@@ -12,6 +12,10 @@
 
 电脑左侧播放本地剧情短片，右侧手机承载回复、求助、核实和模拟交付。动画可以暂停、重播，播放完不会替人选择。从身份入口进入会开始播放；可按画面下的按钮暂停或重播。不计时、不排名。结算首屏保留本章剧照，用一句话解释结果；点「回看我的选择」才翻开只记录本局操作的手记。可返回剧照、重玩，或打印家庭约定卡。
 
+## 比赛结果
+
+「南京欢迎您」团队凭《防骗预演》在 **2026 Qoder 高校创造力大赛** 中获得 **参与奖** 和 **分享奖**。Qoder 于 2026 年 12 月 12 日向团队颁发了官方参赛证书。
+
 ## 团队成员
 
 | 角色 | 学校 | 专业 | 班级 | 姓名 |
@@ -59,6 +63,7 @@
 | 仓库规范补齐（文档） | 沿用公开仓库社区健康文件要求 | `chore/community-standards` | [#9 仓库规范补齐](https://github.com/LeiJei-0/anti-fraud-rehearsal/pull/9) | 已合并，合并提交 [`6ac546e`](https://github.com/LeiJei-0/anti-fraud-rehearsal/commit/6ac546e09a6999f61bcb8056aef6cb5482a1df00) |
 | 合并结果补记与分支归档（文档） | 沿用 #1 的记录习惯 | `docs/merge-record-3` | [#15 合并结果补记](https://github.com/LeiJei-0/anti-fraud-rehearsal/pull/15) | 补写 #8 与 #9 的合并结果、分支归档与新建 Issue |
 | 署名补齐与在线体验地址（文档） | 参赛材料需要完整署名与评委可点开的公网地址 | `docs/team-members` · `docs/third-author` · `docs/second-author` · `docs/online-url` | [#16](https://github.com/LeiJei-0/anti-fraud-rehearsal/pull/16) · [#17](https://github.com/LeiJei-0/anti-fraud-rehearsal/pull/17) · [#18](https://github.com/LeiJei-0/anti-fraud-rehearsal/pull/18) · 本 PR | #16 `92d1763`、#17 `049537a`、#18 `54f5864` 已合并；在线地址与全屏提示写入 README 首屏 |
+| 比赛结果（文档） | 补充 2026 Qoder 高校创造力大赛结果 | `docs/qoder-2026-results` | [#21](https://github.com/LeiJei-0/anti-fraud-rehearsal/pull/21) | [比赛结果](#比赛结果)列出参与奖、分享奖及参赛证书颁发日期 |
 
 - [#4](https://github.com/LeiJei-0/anti-fraud-rehearsal/issues/4) 记录宿舍开场、屏内文字、无配音弹幕、图案入口与直接结算的验收标准，分镜见 [docs/chapter-1-dorm.md](docs/chapter-1-dorm.md)。
 - [80d46a4](https://github.com/LeiJei-0/anti-fraud-rehearsal/commit/80d46a4) 是 Qoder 的宿舍改版实现：先复现并留存改前证据（161 处文字越界，含通知卡片内文字超出卡片 25px、手遮住通知 10%～16%），改后同一检测为 0 处；七条路线 98 项断言与四种结算首屏 32 项断言全部通过，并附「宿舍开场 → A04 点先放一放 → 立即安全离开」的连续录像。**手机尺寸三档字号的结果只计入这一版**，后续桌面版另计。
